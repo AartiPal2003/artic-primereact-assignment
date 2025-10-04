@@ -1,0 +1,16 @@
+.app-container {
+  padding: 1rem;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
+.header {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  margin-bottom:1rem;
+}
+.selection-panel {
+  border:1px solid #ddd;
+  padding:0.5rem;
+  border-radius:8px;
+  min-width:220px;
+}
